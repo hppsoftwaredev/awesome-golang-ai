@@ -142,6 +142,7 @@ Golang AI applications have incredible potential. With unique features like inex
 - [orra](https://github.com/orra-dev/orra): The orra-dev/orra project offers resilience for AI agent workflows.
 - [core](https://github.com/agent-api/core): A fast, agnostic, and powerful Go AI framework for one-shot workflows, building autonomous agents, and working with LLM providers.
 - [gollm](https://github.com/teilomillet/gollm): Unified Go interface for Language Model (LLM) providers. Simplifies LLM integration with flexible prompt management and common task functions.
+- [ai-panel](https://github.com/ai-dashboad/ai-panel): MIT-licensed self-hosted AI API gateway built with Go (Kratos) and React. OpenAI- and Anthropic-compatible relay with upstream key-pool failover, RPM/TPM rate limits, and prepaid usage billing.
 
 ## RAG (Retrieval Augmented Generation)
 
