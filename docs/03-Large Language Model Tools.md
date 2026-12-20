@@ -60,6 +60,9 @@ The Model Context Protocol (MCP) implementations like [mcp-go](https://github.co
 
 [fabric](https://github.com/danielmiessler/fabric) provides a modular framework for solving specific problems using crowdsourced AI prompts. This approach allows developers to leverage community knowledge while maintaining control over the prompt engineering process.
 
+[ai-panel](https://github.com/ai-dashboad/ai-panel) is an MIT-licensed self-hosted AI API gateway written in Go (Kratos) with a React console. It provides OpenAI-compatible and Anthropic-compatible endpoints, cross-protocol conversion, an upstream key pool with automatic failover, RPM/TPM rate limits, and prepaid usage billing.
+
+
 ## Conclusion
 
 The Go ecosystem offers a comprehensive set of tools for developing LLM-powered applications, ranging from low-level SDKs to high-level frameworks. The language's strengths in concurrency, performance, and simplicity make it well-suited for building reliable and efficient AI applications. From GPT integrations and ChatGPT apps to sophisticated agent frameworks and development tools, Go provides the necessary components to create production-ready AI systems. As the field of artificial intelligence continues to evolve, the Go community is actively contributing tools that make it easier to leverage large language models in various applications.
